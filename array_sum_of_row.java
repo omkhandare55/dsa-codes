@@ -49,5 +49,37 @@ public class array_sum_of_row {
             
         }
         System.out.println(sumofboarder);
+        int diagonal=0;
+          for(int i=0;i<m;i++){
+           
+            for(int j=0;j<n;j++){
+                if(i==j){
+                diagonal+=arr[i][j];
+            }
+            }
+            
+            
+        }
+      System.out.println(diagonal);
+        //or
+        int sum =0;
+        int i=0,j=0;
+        while(i<n){
+            sum+=arr[i][j];
+            System.err.println(arr[i][j]);
+            i++;j++;
+        }
+        System.out.println(sum);
+        //opposite daigonal
+        int sum1=0;
+          i=0; 
+          j=n-1;
+        while(i<n){
+            sum1+=arr[i][j];
+            System.err.println(arr[i][j]);
+            i++;j--;
+        }
+        System.out.println(sum1);
+
     }
 }
