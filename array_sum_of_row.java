@@ -15,7 +15,7 @@ public class array_sum_of_row {
             for(int j=0;j<m;j++){
                 sum+=arr[i][j];
             }
-            System.out.println("Row "+ i + sum);
+            System.out.println("Row"+ i+1 +" "+ sum);
         }
     
     for(int i=0;i<m;i++){
